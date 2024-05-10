@@ -1,0 +1,3 @@
+Welcome to the Lingo wiki!
+
+The purpose of this wiki is to collect notes about the requirements, design, and implementation of Lingo, the Lingua Franca package manager and build tool.
