@@ -4,4 +4,4 @@ The purpose of this wiki is to collect notes about the [requirements](requiremen
 
 ## Meeting notes
 - [2024-05-10](meet-2024-05-10)
-- Explore the connection between Lingo and [VS Code Extension](Lingua Franca ‐ VS Code Extension)
+- Explore the connection between Lingo and [VS Code Extension](Lingua-Franca-‐-VS-Code-Extension)
